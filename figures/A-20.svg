@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs>
+<marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#058CB8"/></marker>
+</defs>
+<rect width="1200" height="1200" fill="#FBF8EF"/>
+<text x="60" y="95" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#1A1A1A">判断と測定　第20回</text>
+<text x="60" y="178" font-family="Noto Serif CJK JP" font-weight="bold" font-size="54" fill="#1A1A1A">要領とホリスティックな感覚を結びつける</text>
+<text data-section="1" x="255" y="352" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="40" fill="#1A1A1A">要領</text>
+<rect data-section="1" x="60" y="375" width="390" height="170" rx="16" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
+<text data-section="1" x="255" y="476" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="44" fill="#1A1A1A">くっきりした基準</text>
+<text data-section="1" x="945" y="352" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="38" fill="#1A1A1A">ホリスティックな感覚</text>
+<rect data-section="1" x="750" y="375" width="390" height="170" rx="16" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
+<text data-section="1" x="945" y="448" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="44" fill="#1A1A1A">程度の基準</text>
+<text data-section="2" x="945" y="512" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#1A1A1A">水準の違う例</text>
+<text data-section="2" x="600" y="408" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#1A1A1A">読まれて働く</text>
+<line data-section="2" x1="462" y1="430" x2="736" y2="430" stroke="#1A1A1A" stroke-width="5" marker-end="url(#ai)"/>
+<line data-section="3" x1="738" y1="492" x2="464" y2="492" stroke="#1A1A1A" stroke-width="5" marker-end="url(#ai)"/>
+<text data-section="3" x="600" y="542" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#1A1A1A">写して書く</text>
+<text data-section="3" x="600" y="612" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="38" fill="#1A1A1A">外れ方が似てくる</text>
+<line data-section="3" x1="390" y1="842" x2="262" y2="564" stroke="#058CB8" stroke-width="7" marker-end="url(#aa)"/>
+<line data-section="3" x1="810" y1="842" x2="938" y2="564" stroke="#058CB8" stroke-width="7" marker-end="url(#aa)"/>
+<rect data-section="3" x="300" y="850" width="600" height="170" rx="16" fill="#FBF8EF" stroke="#058CB8" stroke-width="7"/>
+<text data-section="3" x="600" y="925" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="46" fill="#058CB8">外れ方の違う確かめ</text>
+<text data-section="3" x="600" y="987" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="40" fill="#1A1A1A">外の手応え</text>
+</svg>
