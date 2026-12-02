@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs>
+<marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+</defs>
+<rect width="1200" height="1200" fill="#FBF8EF"/>
+<text x="60" y="95" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#1A1A1A">概念工学　第20回</text>
+<text x="60" y="178" font-family="Noto Serif CJK JP" font-weight="bold" font-size="60" fill="#1A1A1A">概念を作る人の技法と倫理</text>
+<text data-section="3" x="445" y="318" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="40" fill="#1A1A1A">手の内</text>
+<line data-section="3" x1="60" y1="342" x2="830" y2="342" stroke="#1A1A1A" stroke-width="5"/>
+<text data-section="3" x="1050" y="318" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="40" fill="#1A1A1A">手の外</text>
+<line data-section="3" x1="960" y1="342" x2="1140" y2="342" stroke="#1A1A1A" stroke-width="5"/>
+<text data-section="1" x="195" y="408" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="38" fill="#1A1A1A">倫理の問い</text>
+<rect data-section="1" x="60" y="430" width="270" height="160" rx="16" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
+<text data-section="1" x="195" y="526" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="44" fill="#1A1A1A">何のために</text>
+<text data-section="1" x="695" y="408" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="38" fill="#1A1A1A">技法の問い</text>
+<rect data-section="1" x="560" y="430" width="270" height="160" rx="16" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
+<text data-section="1" x="695" y="526" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="44" fill="#1A1A1A">どう作るか</text>
+<text data-section="2" x="445" y="484" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#1A1A1A">先に決める</text>
+<line data-section="2" x1="344" y1="510" x2="546" y2="510" stroke="#1A1A1A" stroke-width="5" marker-end="url(#ai)"/>
+<line data-section="2" x1="195" y1="808" x2="195" y2="604" stroke="#1A1A1A" stroke-width="5" marker-end="url(#ai)"/>
+<text data-section="2" x="220" y="718" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#1A1A1A">照らす</text>
+<line data-section="2" x1="695" y1="602" x2="695" y2="806" stroke="#1A1A1A" stroke-width="5" marker-end="url(#ai)"/>
+<text data-section="2" x="720" y="718" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#1A1A1A">戻る</text>
+<rect data-section="2" x="60" y="820" width="770" height="200" rx="16" fill="#FBF8EF" stroke="#058CB8" stroke-width="7"/>
+<text data-section="2" x="445" y="898" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="bold" font-size="46" fill="#058CB8">立つ場所</text>
+<text data-section="3" x="445" y="972" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="42" fill="#1A1A1A">いま持っている言葉と目当て</text>
+<text data-section="3" x="895" y="484" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="36" fill="#1A1A1A">渡す</text>
+<line data-section="3" x1="844" y1="510" x2="946" y2="510" stroke="#1A1A1A" stroke-width="5" marker-end="url(#ai)"/>
+<rect data-section="3" x="960" y="430" width="180" height="160" rx="16" fill="#FBF8EF" stroke="#1A1A1A" stroke-width="5"/>
+<text data-section="3" x="1050" y="525" text-anchor="middle" font-family="Noto Sans CJK JP" font-weight="500" font-size="42" fill="#1A1A1A">読む人</text>
+</svg>
